@@ -1,5 +1,5 @@
 {
-  "id": "Xuptertv.ipk",
+  "id": "com.webosflux.xuptertv.fidelity_3.1.127_all.ipk",
   "version": "3.1.127",
   "type": "web",
   "title": "XuperTV",
@@ -8,6 +8,6 @@
   "sourceUrl": "https://github.com/emanuelaroca99/Webos-xupertv",
   "ipkUrl": "https://raw.githubusercontent.com/emanuelaroca99/Webos-xupertv/main/Xupertv.ipk",
   "ipkHash": {
-    "sha256": "7e604488dd4c32ea73ceea240089139295a65fdd7c82877b6ebec3f5a1595997"
+    "sha256": "e2226f725730fcb9a078d52b24e1171dcfa9e49ae447a1d983349808faca07eb"
   }
 }
