@@ -7,7 +7,7 @@
   },
   "packages": [
     {
-      "id": "com.webosflux.xuptertv.fidelity",
+      "id": "com.webosflux.xuptertv.fidelity_3.1.127_all.ipk",
       "title": "XuperTV",
       "iconUri": "https://raw.githubusercontent.com/emanuelaroca99/Webos-xupertv/main/icon.png",
       "manifestUrl": "https://raw.githubusercontent.com/emanuelaroca99/Webos-xupertv/main/xuptertv.manifest.json"
